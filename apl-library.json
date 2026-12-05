@@ -1,0 +1,20 @@
+{
+  "name": "basicsr",
+  "package": "basicsr",
+  "version": "1.0.0",
+  "title": "مكتبة basicsr — مكتبة basicsr للغة APL للغة APL",
+  "description": "مكتبة basicsr للغة APL. كلمات عربية للغة APL تلف حزمة basicsr.",
+  "entry": "basicsr_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "basicsr"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "basicsr"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-basicsr"
+}
