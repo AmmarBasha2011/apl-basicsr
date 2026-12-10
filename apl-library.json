@@ -3,7 +3,7 @@
  "package": "basicsr",
  "version": "1.0.0",
  "title": "مكتبة basicsr للغة APL",
- "description": "مكتبة basicsr للغة APL. كلمات عربية للغة APL تلف حزمة basicsr.",
+ "description": "تحسين دقة الصور والفيديو بأسماء عربية: معماريات الشبكات، وتهيئة أوزانها، وتمريرها.",
  "entry": "basicsr_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
